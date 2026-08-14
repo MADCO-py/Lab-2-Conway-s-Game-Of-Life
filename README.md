@@ -1,3 +1,4 @@
+<img width="800" height="449" alt="GIF" src="https://github.com/user-attachments/assets/7102ab01-642d-4939-a39c-fcac41172681" />
 # Juego de la Vida (Conway) - Laboratorio
 
 Implementado usando UNICAMENTE la funcion `point()` para dibujar (ver
